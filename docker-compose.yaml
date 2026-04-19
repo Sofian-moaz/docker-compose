@@ -1,0 +1,7 @@
+services: 
+    hello:
+      image: alpine:latest
+      command : echo "first docker compose "
+
+        
+
